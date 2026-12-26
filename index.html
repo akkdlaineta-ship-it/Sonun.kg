@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SONUN Beauty Salon — салон красоты в Бишкеке</title>
+<meta name="description" content="SONUN: стрижки, окрашивание, укладки и уход в Бишкеке. Запись в WhatsApp.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--milk:#f9f4ed;--sand:#ead9ca;--cocoa:#3b2a24;--gold:#a9814e;--glass:rgba(255,250,244,.55);--sh:0 30px 60px -30px rgba(87,55,40,.45)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:16px/1.65 Manrope,system-ui,sans-serif;color:var(--cocoa);background:radial-gradient(60vw 60vw at 90% 0,#f1d9d0,transparent),radial-gradient(50vw 50vw at 0 40%,#efe0c8,transparent),var(--milk);overflow-x:hidden}
+h1,h2,h3,.logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.05}
+h2{font-size:clamp(40px,7vw,76px);margin-bottom:36px}h3{font-size:28px}
+a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}
+section{max-width:1200px;margin:auto;padding:80px 20px}
+.glass{background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid #fff9;box-shadow:var(--sh)}
+header{position:fixed;z-index:9;top:calc(10px + env(safe-area-inset-top));left:12px;right:12px;max-width:1160px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:8px 10px 8px 22px;border-radius:50px}
+.logo{font-size:26px;letter-spacing:.2em;text-decoration:none}
+nav{display:flex;gap:26px}nav a{text-decoration:none;font-size:14px}
+.btn{display:inline-block;border:1px solid var(--gold);border-radius:50px;padding:14px 26px;text-decoration:none;font:500 15px Manrope,sans-serif;cursor:pointer;background:transparent;color:inherit;transition:.35s}
+.btn.main{background:linear-gradient(120deg,#4a342b,#7a5a46);color:#fff8ef;border-color:transparent;box-shadow:var(--sh)}
+.btn:hover{transform:translateY(-3px)}
+.hero{min-height:100svh;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:110px}
+h1{font-size:clamp(84px,13vw,180px);background:linear-gradient(110deg,#3b2a24 40%,#b8935f 60%,#3b2a24 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{letter-spacing:.42em;font-size:14px;margin:0 0 28px}
+.lead{font:italic 28px/1.3 "Cormorant Garamond",serif;max-width:420px;margin-bottom:32px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero>*>*,.stage{animation:in 1s both}.hero p{animation-delay:.2s}.btns{animation-delay:.4s}
+@keyframes in{from{opacity:0;transform:translateY(30px)}}
+.stage{position:relative;perspective:1000px;max-width:440px;width:100%;margin:auto}
+.tilt{transform-style:preserve-3d;transition:transform .3s ease-out}
+.arch{aspect-ratio:3/4.1;border-radius:300px 300px 30px 30px;overflow:hidden;border:10px solid #fff8;box-shadow:var(--sh);background:var(--sand)}
+.ring{position:absolute;width:150px;height:150px;border-radius:50%;border:12px solid #d6b47c;border-top-color:#fff0cf;border-bottom-color:#8d6a3c;right:-30px;top:10%;animation:spin 14s linear infinite;pointer-events:none;box-shadow:var(--sh)}
+@keyframes spin{from{transform:translateZ(90px) rotateX(65deg) rotateY(0)}to{transform:translateZ(90px) rotateX(65deg) rotateY(360deg)}}
+.float{position:absolute;left:-14px;bottom:28px;padding:14px 22px;border-radius:20px;transform:translateZ(70px)}
+.float b{font:500 30px "Cormorant Garamond",serif;display:block}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border-radius:140px 140px 24px 24px;padding:8px 8px 22px;text-align:center;transition:transform .4s;display:flex;flex-direction:column;align-items:center}
+.card:hover{transform:translateY(-10px) rotateX(3deg)}
+.card .ph{width:100%;aspect-ratio:4/5;border-radius:130px 130px 18px 18px;overflow:hidden;background:var(--sand);margin-bottom:16px}
+.card p{font-size:14px;padding:6px 10px 14px;flex:1}.card small{font-weight:700;color:#80592c;margin-bottom:10px}
+.card .btn{padding:8px 20px;font-size:13px}
+.masonry{columns:4 220px;column-gap:14px}
+.masonry button{display:block;width:100%;margin-bottom:14px;border:0;padding:0;border-radius:22px;overflow:hidden;cursor:zoom-in;background:var(--sand);box-shadow:var(--sh)}
+.masonry img{transition:transform .6s}.masonry button:hover img{transform:scale(1.07)}
+dialog{border:0;background:transparent;max-width:100vw;max-height:100dvh;width:100vw;height:100dvh;padding:60px 12px;color:#fff}
+dialog::backdrop{background:rgba(35,23,18,.93)}dialog img{object-fit:contain}
+dialog button{position:fixed;background:#fff2;color:#fff;border:0;border-radius:50%;width:48px;height:48px;font-size:24px;cursor:pointer}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:14px}.collage div{border-radius:24px;overflow:hidden;aspect-ratio:3/4;background:var(--sand)}.collage div:first-child{grid-column:1/3;aspect-ratio:16/10}
+.panel{padding:30px;border-radius:30px}
+label{display:block;font-size:13px;font-weight:700;margin-bottom:14px}
+input,select{display:block;width:100%;margin-top:5px;padding:14px;border-radius:14px;border:1px solid #cdb39c;background:#fffaf4;font:16px Manrope,sans-serif;color:var(--cocoa)}
+iframe{width:100%;height:100%;min-height:360px;border:0;border-radius:30px;filter:sepia(.3)}
+footer{text-align:center;padding:40px 20px calc(100px + env(safe-area-inset-bottom));font-size:13px}
+.wa{display:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:900px){nav{display:none}.hero,.two{grid-template-columns:1fr}.hero{text-align:center}.lead{margin-inline:auto}.btns{justify-content:center}.cards{grid-template-columns:1fr 1fr}.wa{display:block;position:fixed;z-index:8;left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom));text-align:center}}
+@media(max-width:520px){.cards{gap:10px}.card h3{font-size:22px}.card p{font-size:13px;padding-inline:2px}.masonry{columns:2;column-gap:10px}.ring{width:100px;height:100px;right:-8px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header class="glass"><a class="logo" href="#top">SONUN</a><nav><a href="#services">Услуги</a><a href="#gallery">Галерея</a><a href="#about">О салоне</a><a href="#contacts">Контакты</a></nav><a class="btn main" href="#book" style="padding:10px 20px">Записаться</a></header>
+<main>
+<section class="hero" id="top">
+<div><h1>SONUN</h1><p class="sub">BEAUTY SALON</p><p class="lead">«Красота начинается с внимания к деталям».</p>
+<div class="btns"><a class="btn main" href="#book">Записаться на процедуру</a><a class="btn" href="#services">Наши услуги</a></div></div>
+<div class="stage"><div class="tilt" id="tilt"><div class="arch"><img data-p="1522337360788-8b13dee7a37e" alt="Модель с ухоженными волосами" fetchpriority="high"></div><div class="ring"></div><div class="float glass"><b>4,7 ★</b>63 оценки в 2ГИС</div></div></div>
+</section>
+<section id="services"><h2>Услуги</h2><div class="cards" id="cards"></div></section>
+<section id="gallery"><h2>Галерея вдохновения</h2><div class="masonry" id="masonry"></div></section>
+<section id="about" class="two">
+<div><h2>О салоне</h2><p class="lead">Профессиональный подход, комфорт и внимание к каждой детали.</p><p>SONUN — студия красоты, где можно обновить стрижку, решиться на сложное окрашивание или собрать причёску к свадьбе и вечернему выходу. Для гостей есть Wi-Fi. Работаем ежедневно с 10:00 до 22:00.</p></div>
+<div class="collage"><div><img data-p="1781450090585-1a511b7066d9" alt="Интерьер салона красоты" loading="lazy"></div><div><img data-p="1633681926022-84c23e8cb2d6" alt="Рабочие места с зеркалами" loading="lazy"></div><div><img data-p="1761839256791-6a93f89fb8b0" alt="Мастер готовит клиентку" loading="lazy"></div></div>
+</section>
+<section id="book" class="two">
+<div><h2>Запись на процедуру</h2><p class="lead">Выберите услугу, и мы получим вашу заявку в WhatsApp.</p><a class="btn" href="https://wa.me/996704888558" target="_blank" rel="noopener">Открыть чат WhatsApp</a></div>
+<form class="panel glass" id="form">
+<label>Услуга<select id="service" required><option value="">Выберите услугу</option></select></label>
+<label>Ваше имя<input id="name" autocomplete="name" required></label>
+<label>Телефон<input id="phone" type="tel" autocomplete="tel" placeholder="+996 ___ ___ ___" pattern="[0-9+ ()\-]{9,20}" title="Не менее 9 цифр" required></label>
+<button class="btn main" style="width:100%">Отправить в WhatsApp</button>
+<p style="font-size:13px;margin-top:10px">Откроется WhatsApp с готовым текстом. Нажмите «Отправить», время подтвердит администратор.</p>
+</form>
+</section>
+<section id="contacts" class="two">
+<div><h2>Контакты</h2>
+<p><b>Адрес</b><br>Бишкек, Ала-Арчинская улица, 26а, ж/м Ак-Орго</p><p><b>Часы работы</b><br>Ежедневно, 10:00–22:00</p>
+<p><b>Телефон</b><br><a href="tel:+996704888558">+996 704 888 558</a></p>
+<p style="margin-bottom:24px"><b>Instagram</b><br><a href="https://www.instagram.com/sonunn_beauty_/" target="_blank" rel="noopener">@sonunn_beauty_</a></p>
+<div class="btns"><a class="btn main" target="_blank" rel="noopener" href="https://2gis.kg/bishkek/directions/points/%7C74.524536%2C42.844613%3B70000001067262758">Построить маршрут</a><a class="btn" target="_blank" rel="noopener" href="https://2gis.kg/bishkek/geo/70000001067262758">Открыть в 2ГИС</a></div></div>
+<iframe title="Карта: SONUN на Ала-Арчинской, 26а" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=74.5185%2C42.8411%2C74.5305%2C42.8481&layer=mapnik&marker=42.844613%2C74.524536"></iframe>
+</section>
+</main>
+<footer>SONUN Beauty Salon, Бишкек. Фотографии с Unsplash приведены для иллюстрации.</footer>
+<a class="btn main wa" href="#book">Записаться на процедуру</a>
+<dialog id="box" aria-label="Просмотр фото"><img id="big" alt=""><button style="top:12px;right:12px" data-d="0" aria-label="Закрыть">×</button><button style="bottom:12px;left:25%" data-d="-1" aria-label="Назад">‹</button><button style="bottom:12px;right:25%" data-d="1" aria-label="Вперёд">›</button></dialog>
+<script>
+const $=id=>document.getElementById(id),url=(p,w)=>`https://images.unsplash.com/photo-${p}?auto=format&fit=crop&q=75&w=${w}`;
+[
+['Маникюр','1632345031435-8727f6897d53','Аккуратная форма, ухоженная кутикула и покрытие на ваш вкус.'],
+['Педикюр','1519415510236-718bdfcd89c8','Уход за стопами и ногтями для лёгкости и эстетики.'],
+['Женские стрижки','1634449571010-02389ed0f9b0','Форма с учётом длины, структуры волос и ваших привычек.','от 350 сом'],
+['Мужские стрижки','1647140655214-e4a2d914971f','Чёткий силуэт, который удобно укладывать каждый день.','от 250 сом'],
+['Окрашивание волос','1605980766335-d3a41c7332a1','В том числе сложное окрашивание с подбором оттенка.'],
+['Укладки и причёски','1580618672591-eb180b1a973f','Свадебные, вечерние образы и прикорневой объём.'],
+['Наращивание ногтей','1604654894610-df63bc536371','Желаемая длина и форма с выразительным дизайном.'],
+['Шугаринг','1708966847287-1eab5e87686b','Сахарная депиляция для гладкой кожи.']
+].forEach(([n,p,t,c])=>{
+$('cards').insertAdjacentHTML('beforeend',`<article class="card glass"><div class="ph"><img src="${url(p,600)}" alt="${n}" loading="lazy"></div><h3>${n}</h3><p>${t}</p><small>${c||'Цену уточняйте'}</small><a class="btn" href="#book" data-s="${n}">Выбрать</a></article>`);
+$('service').add(new Option(n))});
+['Детская стрижка','Химическая завивка'].forEach(n=>$('service').add(new Option(n)));
+const shots=[['1610992015762-45dca7fa3a85','Нежно-розовый маникюр'],['1785456283212-338f5bc44d50','Локоны: блонд и брюнет'],['1707725238063-0c54fb6963d1','Красный педикюр'],['1614020863825-28a0bb7e3c3c','Собранная причёска'],['1607779097040-26e80aa78e66','Дизайн с блёстками'],['1779350676620-fde279b1d023','Гладкое каре'],['1570172619644-dfd03ed5d881','Уход за лицом'],['1599011176306-4a96f1516d4d','Оформление бороды'],['1785456390070-9960e3997066','Укладка волнами'],['1630843599725-32ead7671867','Белый маникюр'],['1600948836101-f9ffda59d250','Кресла и зеркала салона'],['1772322586754-34c9e6f5be6f','Френч с акцентом']];
+shots.forEach(([p,a],i)=>$('masonry').insertAdjacentHTML('beforeend',`<button data-i="${i}" style="aspect-ratio:${['3/4','1','4/5','2/3'][i%4]}" aria-label="Открыть: ${a}"><img src="${url(p,600)}" alt="${a}" loading="lazy"></button>`));
+document.querySelectorAll('[data-p]').forEach(i=>i.src=url(i.dataset.p,900));
+let cur=0;const show=i=>{cur=(i+shots.length)%shots.length;$('big').src=url(shots[cur][0],1600);$('big').alt=shots[cur][1]};
+document.addEventListener('click',e=>{
+const s=e.target.closest('[data-s]'),g=e.target.closest('[data-i]'),d=e.target.closest('[data-d]');
+if(s)$('service').value=s.dataset.s;
+if(g){show(+g.dataset.i);$('box').showModal()}
+if(d)+d.dataset.d?show(cur+ +d.dataset.d):$('box').close()});
+$('box').addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+$('form').onsubmit=e=>{e.preventDefault();location.href='https://wa.me/996704888558?text='+encodeURIComponent(`Здравствуйте! Хочу записаться в SONUN.\nУслуга: ${$('service').value}\nИмя: ${$('name').value}\nТелефон: ${$('phone').value}`)};
+const t=$('tilt');if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){
+t.parentElement.onpointermove=e=>{const r=t.parentElement.getBoundingClientRect();t.style.transform=`rotateY(${((e.clientX-r.left)/r.width-.5)*14}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*10}deg)`};
+t.parentElement.onpointerleave=()=>t.style.transform=''}
+</script></body></html>
